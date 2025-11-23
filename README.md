@@ -696,7 +696,7 @@ TestMaster/
 
 ### Documentazione Disponibile
 
-- **[Relazione Tecnica Completa (PDF)](docs/ITSS_Documentazione_2324.pdf)** - 44 pagine di analisi dettagliata
+- **[Relazione Tecnica Completa (PDF)](ITSS/RELAZIONE)** - 44 pagine di analisi dettagliata
 - **Test Cases Excel** - Documentazione test case con template
 - **JavaDoc** - Documentazione del codice (generabile con `mvn javadoc:javadoc`)
 - **Coverage Reports** - Report JaCoCo e PITest
